@@ -1,0 +1,7 @@
+# 直连名单（classical text）
+# 把域名发给小秘书写入此文件，手机端点更新规则生效
+DOMAIN-KEYWORD,clickworker
+DOMAIN-KEYWORD,ibkr
+DOMAIN-KEYWORD,hsbc
+DOMAIN-KEYWORD,oracle
+DOMAIN-KEYWORD,alibabacloud
